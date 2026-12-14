@@ -12,7 +12,7 @@ I present my experience as **6 years of overall IT experience, including 3 years
 |---|---|
 | Cloud | AWS — EC2, S3, VPC, IAM, RDS, ELB/ALB, Auto Scaling, Route 53, Lambda |
 | Infrastructure as Code | Terraform, AWS CloudFormation |
-| CI/CD | Jenkins, GitHub Actions, GitLab CI/CD |
+| CI/CD | Jenkins, GitHub Actions, |
 | Containers & orchestration | Docker, Kubernetes, Amazon EKS, Helm |
 | GitOps & configuration management | Argo CD, Ansible |
 | Monitoring & logging | Prometheus, Grafana, Amazon CloudWatch, ELK |
