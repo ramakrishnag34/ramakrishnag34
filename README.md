@@ -42,6 +42,7 @@ I'm looking for an **AWS DevOps Engineer** opportunity in **Hyderabad, India**, 
 ## Connect
 
 - GitHub: [@ramakrishnag34](https://github.com/ramakrishnag34)
+- Gmail: ramakrishnag34@gmail.com
 
 ---
 
